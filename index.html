@@ -4,33 +4,7 @@
   <head>
     <meta charset="UTF-8" />
 
-    <!-- Website Favicon -->
-    <link
-      rel="icon"
-      type="image/png"
-      href="/favicon.png"
-    />
-
-    <!-- Website Icon for Apple Devices -->
-    <link
-      rel="apple-touch-icon"
-      href="/favicon.png"
-    />
-
-    <!-- Responsive Design -->
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
-    />
-
-    <!-- Website Title -->
-    <title>PRAMOD.DEV | Pramod Kushwah</title>
-
-    <!-- SEO Description -->
-    <meta
-      name="description"
-      content="Pramod Kushwah - Aspiring Full Stack Web Developer. Explore my portfolio, skills, projects and development journey."
-    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Google Search Console Verification -->
     <meta
@@ -38,26 +12,68 @@
       content="nxvAJTgb3Cfeqc8IN5apucUsWlrcblnR_MUluNtyUJU"
     />
 
-    <!-- Theme Color -->
+    <!-- SEO Title -->
+    <title>Pramod Kushwah | Full Stack Web Developer Portfolio</title>
+
+    <!-- SEO Description -->
     <meta
-      name="theme-color"
-      content="#08080d"
+      name="description"
+      content="Explore the portfolio of Pramod Kushwah, a Computer Science student and aspiring Full Stack Web Developer from Agra, India. Discover his skills, projects and development journey."
     />
 
-    <!-- Author -->
-    <meta
-      name="author"
-      content="Pramod Kushwah"
+    <!-- Search Engine Instructions -->
+    <meta name="robots" content="index, follow" />
+
+    <!-- Canonical URL -->
+    <link
+      rel="canonical"
+      href="https://pramod-dev-portfolio.vercel.app/"
     />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+
+    <!-- Theme and Author -->
+    <meta name="theme-color" content="#08080d" />
+    <meta name="author" content="Pramod Kushwah" />
+
+    <!-- Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Pramod Kushwah | PRAMOD.DEV" />
+    <meta
+      property="og:description"
+      content="Official portfolio of Pramod Kushwah — aspiring Full Stack Web Developer."
+    />
+    <meta
+      property="og:url"
+      content="https://pramod-dev-portfolio.vercel.app/"
+    />
+    <meta
+      property="og:image"
+      content="https://pramod-dev-portfolio.vercel.app/images/pramod-avatar.webp"
+    />
+
+    <!-- Person Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Pramod Kushwah",
+        "url": "https://pramod-dev-portfolio.vercel.app/",
+        "image": "https://pramod-dev-portfolio.vercel.app/images/pramod-avatar.webp",
+        "jobTitle": "Aspiring Full Stack Web Developer",
+        "description": "Computer Science student and aspiring Full Stack Web Developer from Agra, India.",
+        "sameAs": [
+          "https://github.com/Pramodkushwah"
+        ]
+      }
+    </script>
   </head>
 
   <body>
     <div id="root"></div>
 
-    <!-- React Application -->
-    <script
-      type="module"
-      src="/src/main.jsx"
-    ></script>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
