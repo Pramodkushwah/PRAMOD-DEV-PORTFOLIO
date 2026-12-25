@@ -1,0 +1,86 @@
+
+/*
+===========================================================
+PROJECT: PRAMOD.DEV
+FILE: index.css
+
+PURPOSE:
+Global styles shared by the entire website.
+
+Includes:
+1. CSS reset
+2. Font configuration
+3. Default colors
+4. Box sizing
+5. Smooth scrolling
+===========================================================
+*/
+
+
+/* Import Google Fonts */
+
+@import url(
+  'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap'
+);
+
+
+/* Universal CSS reset */
+
+* {
+  margin: 0;
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+
+/* Smooth scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Main body styling */
+
+body {
+  font-family: 'Inter', sans-serif;
+
+  background: #080810;
+
+  color: #f8fafc;
+
+  min-width: 320px;
+}
+
+
+/* Remove default button and input font mismatch */
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+
+/* Text selection styling */
+
+::selection {
+  background: #8b5cf6;
+
+  color: #ffffff;
+}
+
+
+/* Remove default link decoration */
+
+a {
+  text-decoration: none;
+}
+
+
+/* Prevent unwanted horizontal scrolling */
+
+body {
+  overflow-x: hidden;
+}
